@@ -72,7 +72,7 @@ DataLoader.plot_random_epoch(train_data)
 not, is there anything that you can imagine changing in the future?
 
 * Added `DataLoader` class to load the dataset according to epochs and batch size (for more details refer documentation)
-* Refer [Future Work](https://github.com/srivathsapv/dicom-munge#future-work)
+* Refer [Future Work](https://github.com/srivathsapv/dicom-munge/wiki/Phase-1-Answers#future-work)
 
 2. How do you/did you verify that the pipeline was working correctly?
 
@@ -100,7 +100,7 @@ think of any improvements/enhancements to the pipeline that you could build in?
     case the data points are instances of `DataElement`, which the class could not handle
     * Even though I have used `yield` wherever possible, for huge datasets, need to refactor the code such that it works in a
     parallel manner
-    * Refer [Future Work](https://github.com/srivathsapv/dicom-munge#future-work)
+    * Refer [Future Work](https://github.com/srivathsapv/dicom-munge/wiki/Phase-1-Answers#future-work)
 
 ### Code Organization
 
