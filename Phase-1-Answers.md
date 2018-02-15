@@ -123,3 +123,11 @@ To run the tests and generate coverage report, run the following command
 $ pytest --cov=munge --cov-report=html tests/
 ```
 HTML coverage report can be found in `htmlcov/index.html`. Currently the code is 93% covered.
+
+### Future Work
+* More exception handling
+* Performance testing
+* Data cleaning - Adaptive Histogram Equalization/Mean Normalization
+* Integration with LogDNA for better log monitoring
+* Unit tests are not exhaustive. Just the critical functionality is tested. More coverage can be added in the future.
+* Dockerize the app
